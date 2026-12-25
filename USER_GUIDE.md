@@ -1,6 +1,6 @@
 # CourseCode Desktop User Guide
 
-> **CourseCode Desktop is retired.** Use [CourseCode Framework](https://coursecodeframework.com/desktop/) instead. This guide is kept for reference only.
+> This app has been replaced by [CourseCode Framework](https://github.com/course-code-framework/coursecode).
 
 CourseCode Desktop is the local-first desktop app for creating, previewing, exporting, and optionally deploying CourseCode projects without needing terminal or Node.js setup.
 
