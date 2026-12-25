@@ -10,7 +10,7 @@
   "bugs": {
     "url": "https://github.com/course-code-framework/coursecode-desktop/issues"
   },
-  "homepage": "https://coursecodedesktop.com",
+  "homepage": "https://coursecodeframework.com/desktop/",
   "packageManager": "npm@11.10.0",
   "license": "MIT",
   "author": "Seth Vincent",
